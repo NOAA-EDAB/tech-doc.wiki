@@ -8,6 +8,7 @@ Tech doc uses Travis CI to automatically update the technical documentation when
 ### How is Travis setup?
 The [.travis.yml](https://github.com/NOAA-EDAB/tech-doc/blob/master/.travis.yml) configures the virtual machine that the document is built on. The virtual machine is set up using a Linux system using R as the programming language. 
 
-### Further resources
+### More resources
 - [Documentation on Travis CI](https://docs.travis-ci.com/)  
 - [Travis CI for r](https://docs.travis-ci.com/user/languages/r)
+- [Beginners guide to Travis](https://juliasilge.com/blog/beginners-guide-to-travis/)
